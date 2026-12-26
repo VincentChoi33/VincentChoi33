@@ -6,15 +6,15 @@ I’m a robotics and machine learning engineer in Melbourne and a PhD researcher
 
 ### From sensor data to a scene
 
-| Project | What I built and checked |
-| :--- | :--- |
-| [ROS 2 stereo segmentation](https://github.com/VincentChoi33/ros2-stereo-segmentation) | I paired two camera streams, stitched the views and ran Mask2Former on the panorama. [See the camera order](https://github.com/VincentChoi33/ros2-stereo-segmentation#camera-order-and-calibration) and why a visible seam can remain. |
-| [Gaussian splatting](https://github.com/VincentChoi33/gaussian-splatting-pipeline) | I connected view selection, reconstruction, training and compression. In one [recorded comparison](https://github.com/VincentChoi33/gaussian-splatting-pipeline#visual-comparison), shrinking a scene from 271 MB to 30 MB lowered PSNR by 6.73 dB. |
-| [LiDAR preprocessing](https://github.com/VincentChoi33/lidar-pointcloud-preprocessing) | I used IMU data to correct motion during a scan. A [synthetic wall test](https://github.com/VincentChoi33/lidar-pointcloud-preprocessing#one-test-that-caught-a-real-timing-bug) exposed a timing error in the C++ deskew plugin. |
+**[ROS 2 stereo segmentation](https://github.com/VincentChoi33/ros2-stereo-segmentation)** · I stitched two camera streams and ran Mask2Former on the panorama. [See how I aligned the views](https://github.com/VincentChoi33/ros2-stereo-segmentation#camera-order-and-calibration) and why a seam can remain.
+
+**[Gaussian splatting](https://github.com/VincentChoi33/gaussian-splatting-pipeline)** · I connected view selection, reconstruction, training and compression. In one [recorded comparison](https://github.com/VincentChoi33/gaussian-splatting-pipeline#visual-comparison), shrinking a scene from 271 MB to 30 MB lowered PSNR by 6.73 dB.
+
+**[LiDAR preprocessing](https://github.com/VincentChoi33/lidar-pointcloud-preprocessing)** · I used IMU data to correct motion during a scan. A [synthetic wall test](https://github.com/VincentChoi33/lidar-pointcloud-preprocessing#one-test-that-caught-a-real-timing-bug) exposed a timing error in the C++ plugin. Fixing it reduced the error from 7.25 mm to under 0.1 mm on that test.
 
 ### Try the browser demos
 
-- **[Seoul flood preview](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=en)** · Choose **Cloudburst** on the built-in scene and watch the water depth. Rainfall is accelerated for demonstration. [한국어](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=ko) · [Source](https://github.com/VincentChoi33/address-to-digital-twin-mvp)
+- **[Seoul flood preview](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=en)** · Choose **Cloudburst** or **Try 140 mm/h rain** on mobile. Watch the water depth change as the demo speeds up rainfall. [한국어](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=ko) · [Source](https://github.com/VincentChoi33/address-to-digital-twin-mvp)
 - **[Terrain masks](https://vincentchoi33.github.io/neoterrain-map/?lang=en)** · Choose **Try demo**, select a synthetic shape and open **Results** to export GeoJSON. [한국어](https://vincentchoi33.github.io/neoterrain-map/?lang=ko) · [Source](https://github.com/VincentChoi33/neoterrain-map)
 
 ### Image restoration
