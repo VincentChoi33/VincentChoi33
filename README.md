@@ -2,7 +2,7 @@
 
 I’m a robotics and machine learning engineer in Melbourne and a PhD researcher at **Swinburne University of Technology**. I study vehicle-specific traversability, using cameras and LiDAR to estimate where a given vehicle can drive in unstructured environments.
 
-[Watch the ROS 2 pipeline](https://github.com/VincentChoi33/ros2-stereo-segmentation#ros-2-stereo-segmentation) · [Try the flood demo](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=en) · [Explore the map](https://vincentchoi33.github.io/neoterrain-map/?lang=en) · [LinkedIn](https://au.linkedin.com/in/hyunyoung-choi-cv)
+[Watch the ROS 2 pipeline](https://github.com/VincentChoi33/ros2-stereo-segmentation#ros-2-stereo-segmentation) · [Compare drainage](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=en) · [Explore terrain](https://vincentchoi33.github.io/neoterrain-map/?lang=en) · [LinkedIn](https://au.linkedin.com/in/hyunyoung-choi-cv)
 
 ### From sensor data to a scene
 
@@ -14,8 +14,8 @@ I’m a robotics and machine learning engineer in Melbourne and a PhD researcher
 
 ### Try the browser demos
 
-- **[Seoul flood preview](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=en)** · Choose **Cloudburst** or **Try 140 mm/h rain** on mobile. Watch the water depth change as the demo speeds up rainfall. [한국어](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=ko) · [Source](https://github.com/VincentChoi33/address-to-digital-twin-mvp)
-- **[Terrain masks](https://vincentchoi33.github.io/neoterrain-map/?lang=en)** · Choose **Try demo**, select a synthetic shape and open **Results** to export GeoJSON. [한국어](https://vincentchoi33.github.io/neoterrain-map/?lang=ko) · [Source](https://github.com/VincentChoi33/neoterrain-map)
+- **[Flood Twin](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=en)** · Replay a storm on a Seoul block. Switch to [Difference](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=en&layout=change) to see where four extra drains change the water depth in this illustrative model. [한국어](https://vincentchoi33.github.io/address-to-digital-twin-mvp/?lang=ko) · [Source](https://github.com/VincentChoi33/address-to-digital-twin-mvp)
+- **[NeoTerrain](https://vincentchoi33.github.io/neoterrain-map/?lang=en)** · Drag across Paldang Lake to compare satellite imagery with slope and land cover. Draw an elevation profile or [rotate the terrain in 3D](https://vincentchoi33.github.io/neoterrain-map/?lang=en&view=3d). [한국어](https://vincentchoi33.github.io/neoterrain-map/?lang=ko) · [Source](https://github.com/VincentChoi33/neoterrain-map)
 
 ### Image restoration
 
